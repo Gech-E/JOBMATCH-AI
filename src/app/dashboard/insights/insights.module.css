@@ -1,0 +1,70 @@
+.page { animation: fadeInUp 0.5s ease; }
+.header { margin-bottom: var(--space-8); }
+.title { font-size: var(--font-size-2xl); font-weight: var(--font-weight-bold); color: var(--text-primary); margin-bottom: var(--space-1); }
+.subtitle { color: var(--text-secondary); font-size: var(--font-size-sm); }
+
+.layout { display: flex; flex-direction: column; gap: var(--space-6); }
+
+.section {}
+.sectionTitle { font-size: var(--font-size-lg); font-weight: var(--font-weight-semibold); color: var(--text-primary); margin-bottom: var(--space-1); }
+.sectionSub { font-size: var(--font-size-sm); color: var(--text-tertiary); margin-bottom: var(--space-6); }
+
+/* Skill Bars */
+.skillBars { display: flex; flex-direction: column; gap: var(--space-4); }
+.skillRow { display: flex; align-items: center; gap: var(--space-4); }
+.skillLabel { width: 140px; flex-shrink: 0; }
+.skillName { font-size: var(--font-size-sm); font-weight: var(--font-weight-medium); color: var(--text-primary); display: block; }
+.skillCategory { font-size: var(--font-size-xs); color: var(--text-tertiary); }
+.barContainer { flex: 1; display: flex; align-items: center; gap: var(--space-3); }
+.bar { flex: 1; height: 10px; background: var(--bg-tertiary); border-radius: var(--radius-full); overflow: hidden; }
+.barFill { height: 100%; border-radius: var(--radius-full); transition: width 1s ease; }
+.barValue { font-size: var(--font-size-sm); font-weight: var(--font-weight-semibold); color: var(--text-secondary); min-width: 40px; text-align: right; }
+
+/* Learning Paths */
+.learningGrid { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-4); }
+.learningCard {
+  background: var(--bg-secondary); border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl); padding: var(--space-5);
+  transition: all var(--transition-base);
+}
+.learningCard:hover { box-shadow: var(--shadow-md); border-color: var(--color-primary-200); transform: translateY(-2px); }
+.learningTop { display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-3); }
+.learningIcon { font-size: 2rem; }
+.learningTitle { font-size: var(--font-size-base); font-weight: var(--font-weight-semibold); color: var(--text-primary); margin-bottom: 2px; }
+.learningProvider { font-size: var(--font-size-xs); color: var(--text-tertiary); margin-bottom: var(--space-3); }
+.learningDesc { font-size: var(--font-size-sm); color: var(--text-secondary); line-height: var(--line-height-relaxed); margin-bottom: var(--space-3); }
+.learningImpact {
+  display: flex; align-items: center; gap: var(--space-2);
+  padding: var(--space-2) var(--space-3); background: var(--color-success-light);
+  border-radius: var(--radius-md); font-size: var(--font-size-xs); font-weight: var(--font-weight-semibold);
+}
+.impactIcon { font-size: var(--font-size-sm); }
+.impactText { color: var(--color-success); }
+
+/* Trajectory */
+.trajectory { padding: var(--space-4) 0; }
+.trajPoint { display: flex; gap: var(--space-5); }
+.projected { opacity: 0.85; }
+.trajDot { display: flex; flex-direction: column; align-items: center; }
+.dot { width: 14px; height: 14px; border-radius: 50%; flex-shrink: 0; }
+.trajLine { width: 2px; flex: 1; min-height: 50px; background: var(--border-color); }
+.trajContent {
+  display: flex; align-items: center; gap: var(--space-3);
+  padding-bottom: var(--space-6);
+}
+.trajYear { font-size: var(--font-size-sm); font-weight: var(--font-weight-bold); color: var(--text-tertiary); min-width: 40px; }
+.trajRole { font-size: var(--font-size-base); font-weight: var(--font-weight-medium); color: var(--text-primary); }
+
+/* Market Insights */
+.insightGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-4); }
+.insightCard { text-align: center; }
+.insightEmoji { font-size: 2.5rem; display: block; margin-bottom: var(--space-3); }
+.insightTitle { font-size: var(--font-size-base); font-weight: var(--font-weight-semibold); color: var(--text-primary); margin-bottom: var(--space-2); }
+.insightDesc { font-size: var(--font-size-sm); color: var(--text-secondary); line-height: var(--line-height-relaxed); }
+
+@media (max-width: 768px) {
+  .learningGrid { grid-template-columns: 1fr; }
+  .insightGrid { grid-template-columns: 1fr; }
+  .skillRow { flex-direction: column; align-items: flex-start; gap: var(--space-2); }
+  .skillLabel { width: 100%; display: flex; justify-content: space-between; }
+}

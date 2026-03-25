@@ -1,0 +1,68 @@
+.page { animation: fadeInUp 0.5s ease; }
+
+.header {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-bottom: var(--space-6);
+}
+.title { font-size: var(--font-size-2xl); font-weight: var(--font-weight-bold); color: var(--text-primary); margin-bottom: var(--space-1); }
+.subtitle { color: var(--text-secondary); font-size: var(--font-size-sm); }
+
+.filters {
+  display: flex; gap: var(--space-2); margin-bottom: var(--space-6); flex-wrap: wrap;
+}
+
+.filterBtn {
+  padding: var(--space-2) var(--space-4); border-radius: var(--radius-full);
+  border: 1px solid var(--border-color); background: var(--bg-card);
+  font-family: var(--font-family); font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium); color: var(--text-secondary);
+  cursor: pointer; transition: all var(--transition-fast);
+}
+
+.filterBtn:hover { border-color: var(--color-primary-400); color: var(--text-primary); }
+
+.filterActive {
+  background: var(--gradient-primary) !important; color: white !important;
+  border-color: transparent !important;
+}
+
+.list { display: flex; flex-direction: column; gap: var(--space-2); }
+
+.item {
+  display: flex; align-items: flex-start; gap: var(--space-4);
+  padding: var(--space-5); background: var(--bg-card);
+  border: 1px solid var(--border-color); border-radius: var(--radius-xl);
+  cursor: pointer; transition: all var(--transition-fast); position: relative;
+}
+
+.item:hover { box-shadow: var(--shadow-sm); border-color: var(--color-primary-200); }
+
+.unread {
+  background: var(--gradient-card); border-color: var(--color-primary-200);
+}
+
+.icon { font-size: 1.5rem; flex-shrink: 0; margin-top: 2px; }
+
+.content { flex: 1; }
+
+.notifTitle {
+  font-size: var(--font-size-base); font-weight: var(--font-weight-semibold);
+  color: var(--text-primary); margin-bottom: 2px;
+}
+
+.message {
+  font-size: var(--font-size-sm); color: var(--text-secondary);
+  line-height: var(--line-height-relaxed); margin-bottom: var(--space-2);
+}
+
+.time { font-size: var(--font-size-xs); color: var(--text-tertiary); }
+
+.dot {
+  width: 8px; height: 8px; border-radius: 50%; background: var(--color-primary-500);
+  flex-shrink: 0; margin-top: 8px;
+}
+
+.empty {
+  text-align: center; padding: var(--space-16); color: var(--text-tertiary);
+}
+.empty span { font-size: 3rem; display: block; margin-bottom: var(--space-4); }
